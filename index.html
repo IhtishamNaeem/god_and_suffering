@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>God & Suffering - Logical Rebuttals</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Hind+Siliguri:wght@300;400;500;600&family=Merriweather:ital,wght@0,300;0,700;1,300&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #1a1a1a;
+            --bg-paper: #f4f4f4;
+            --accent-gold: #c5a059;
+            --text-main: #333;
+            --danger: #8b0000; /* Dark Red for Arguments */
+            --success: #2e5c55; /* Deep Green/Teal for Answers */
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #333; /* Browser bg */
+            margin: 0;
+            padding: 20px;
+            color: var(--text-main);
+            line-height: 1.7;
+        }
+
+        /* Mobile Container */
+        .container {
+            max-width: 550px;
+            margin: 0 auto;
+        }
+
+        .page {
+            background-color: var(--bg-paper);
+            padding: 40px 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+            border-top: 5px solid var(--accent-gold);
+        }
+
+        .page:last-child {
+            page-break-after: auto;
+        }
+
+        /* Cover Page */
+        .cover-page {
+            text-align: center;
+            background: linear-gradient(180deg, #1a1a1a 0%, #2c2c2c 100%);
+            color: #e0e0e0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 600px;
+            border: 1px solid #444;
+        }
+
+        .cover-icon {
+            font-size: 4em;
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5em;
+            margin: 0;
+            line-height: 1.2;
+            letter-spacing: 2px;
+            color: #fff;
+        }
+
+        .bangla-title {
+            font-size: 1.2em;
+            margin-top: 15px;
+            color: var(--accent-gold);
+            font-weight: 500;
+        }
+
+        .tagline {
+            font-family: 'Merriweather', serif;
+            font-style: italic;
+            opacity: 0.8;
+            margin-top: 30px;
+            font-size: 0.9em;
+            border-top: 1px solid #555;
+            border-bottom: 1px solid #555;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        /* Intro Section */
+        h2 {
+            font-family: 'Cinzel', serif;
+            color: var(--bg-dark);
+            border-bottom: 2px solid var(--accent-gold);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .intro-box {
+            background: #e8e8e8;
+            padding: 20px;
+            border-left: 4px solid var(--bg-dark);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        /* Argument Cards */
+        .debate-card {
+            margin-bottom: 40px;
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .card-num {
+            font-family: 'Cinzel', serif;
+            font-size: 3em;
+            color: rgba(0,0,0,0.1);
+            font-weight: bold;
+            margin-right: 15px;
+            line-height: 1;
+        }
+
+        .card-title {
+            font-weight: 700;
+            font-size: 1.1em;
+            text-transform: uppercase;
+            color: var(--bg-dark);
+        }
+
+        /* The Argument (Attack) */
+        .argument-box {
+            background: rgba(139, 0, 0, 0.05);
+            border-left: 3px solid var(--danger);
+            padding: 15px;
+            margin-bottom: 20px;
+            color: var(--danger);
+        }
+        
+        .label-arg {
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* The Answer (Defense) */
+        .answer-box {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 20px;
+            position: relative;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+        }
+
+        .answer-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--success);
+        }
+
+        .label-ans {
+            font-weight: bold;
+            color: var(--success);
+            text-transform: uppercase;
+            font-size: 0.8em;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .defense-name {
+            font-family: 'Merriweather', serif;
+            font-style: italic;
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #777;
+            font-size: 0.9em;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+
+        .social-links a {
+            color: var(--bg-dark);
+            text-decoration: none;
+            margin: 0 5px;
+            font-weight: 600;
+        }
+
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { max-width: 100%; margin: 0; }
+            .page { box-shadow: none; border: 1px solid #ccc; margin-bottom: 0; padding: 40px; }
+            .cover-page { color: white !important; background: #1a1a1a !important; -webkit-print-color-adjust: exact; }
+            .argument-box { background-color: #fff5f5 !important; -webkit-print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="page cover-page">
+        <div class="cover-icon">⚖️</div>
+        <h1>GOD &<br>SUFFERING</h1>
+        <div class="bangla-title">নাস্তিকদের ৩টি কঠিন তর্কের লজিক্যাল জবাব</div>
+        <div class="tagline">"ইমোশন দিয়ে নয়, ফিলোসফি ও ইসলাম দিয়ে তর্কে জিতুন।"</div>
+        
+        <div style="margin-top: 60px; font-size: 0.9em; opacity: 0.8;">
+            LOGICAL REBUTTALS BY<br>
+            <strong style="font-size: 1.2em; color: var(--accent-gold);">ইহতিশামুল হক নাঈম</strong><br>
+            AI Engineer & Islamic Scholar
+        </div>
+    </div>
+
+    <div class="page">
+        <h2>ভূমিকা (Introduction)</h2>
+        <div class="intro-box">
+            "Problem of Evil" বা পৃথিবীতে অশুভের অস্তিত্ব—এটি নাস্তিকদের সবচেয়ে বড় হাতিয়ার। তারা আবেগকে পুঁজি করে প্রশ্ন তোলে। আমাদের কাজ হলো আবেগ সরিয়ে লজিক দিয়ে এর উত্তর দেওয়া।
+        </div>
+
+        <div class="debate-card">
+            <div class="card-header">
+                <span class="card-num">01</span>
+                <span class="card-title">Omniscience vs Evil</span>
+            </div>
+
+            <div class="argument-box">
+                <span class="label-arg">🚫 The Atheist's Argument:</span>
+                "ঈশ্বর যদি সব জানেন (সর্বজ্ঞ), তবে তিনি কেন আগে থেকেই খারাপ ঘটনাটা আটকালেন না?"
+            </div>
+
+            <div class="answer-box">
+                <span class="label-ans">🛡️ The Logical Answer:</span>
+                <span class="defense-name">(The Free Will Defense)</span>
+                <p>"আল্লাহ মানুষকে রোবট বা ফেরেশতা হিসেবে বানাননি, তিনি মানুষকে 'ফ্রি-উইল' বা স্বাধীন ইচ্ছাশক্তি দিয়েছেন। স্বাধীনতা মানেই হলো—ভালো করার ক্ষমতার পাশাপাশি খারাপ করার ক্ষমতাও থাকা।</p>
+                <p>যদি আল্লাহ প্রতিবার কেউ খারাপ কাজ করতে গেলেই হাত আটকে দিতেন (যেমন: কেউ কাউকে মারতে গেলে হাত অবশ হয়ে যাওয়া), তবে তো পৃথিবীতে কোনো 'পরীক্ষা' থাকতো না। সবাই বাধ্য হয়ে ভালো হতো।</p>
+                <p>আল্লাহ চান আমরা স্বেচ্ছায় ভালো কাজ করি, বাধ্য হয়ে নয়। দুনিয়ার এই অনাচার আল্লাহর অক্ষমতা নয়, মানুষের স্বাধীনতার অপব্যবহার।"</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="debate-card">
+            <div class="card-header">
+                <span class="card-num">02</span>
+                <span class="card-title">Natural Disasters</span>
+            </div>
+
+            <div class="argument-box">
+                <span class="label-arg">🚫 The Atheist's Argument:</span>
+                "প্রাকৃতিক দুর্যোগ (ভূমিকম্প/সুনামি) কেন হয়? এখানে তো মানুষের হাত নেই। ঈশ্বর কি নিষ্ঠুর?"
+            </div>
+
+            <div class="answer-box">
+                <span class="label-ans">🛡️ The Logical Answer:</span>
+                <span class="defense-name">(The Warning & Wisdom)</span>
+                <p>"দুনিয়াটা আমাদের 'স্থায়ী নিবাস' বা 'জান্নাত' নয়। জান্নাতে কোনো দুঃখ নেই, কিন্তু দুনিয়া একটি পরীক্ষাগার। পরীক্ষার হলে এসি নষ্ট থাকলে বা প্রশ্ন কঠিন হলে সেটাকে নিষ্ঠুরতা বলা যায় না, সেটা পরীক্ষার অংশ।</p>
+                <p>প্রাকৃতিক দুর্যোগ আমাদের মনে করিয়ে দেয় আমরা কতটা অসহায় এবং প্রকৃতির ওপর আমাদের কোনো নিয়ন্ত্রণ নেই। এটি আমাদের অহংকার ভেঙে মাটির মানুষে পরিণত করে এবং রবের দিকে ফিরে আসতে বাধ্য করে।</p>
+                <p>যা আপাতদৃষ্টিতে ধ্বংস মনে হচ্ছে, তা হয়তো বৃহত্তর কোনো অকল্যাণ থেকে আমাদের বাঁচাচ্ছে বা পরকালে আমাদের মর্যাদা বাড়াচ্ছে।"</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="debate-card">
+            <div class="card-header">
+                <span class="card-num">03</span>
+                <span class="card-title">Innocent Suffering</span>
+            </div>
+
+            <div class="argument-box">
+                <span class="label-arg">🚫 The Atheist's Argument:</span>
+                "একটি নিষ্পাপ শিশু কেন ক্যানসারে মারা যাবে? তার তো কোনো পাপ নেই।"
+            </div>
+
+            <div class="answer-box">
+                <span class="label-ans">🛡️ The Logical Answer:</span>
+                <span class="defense-name">(The Eternal Justice)</span>
+                <p>"আমরা পুরো মুভি না দেখে শুধু ট্র্যাজেডি সিন দেখে বিচার করছি। ইসলামের দৃষ্টিতে, ওই শিশুটির মৃত্যু তার জন্য 'শাস্তি' নয়। মৃত্যু মানেই অস্তিত্বের বিনাশ নয়।</p>
+                <p>আল্লাহ তাকে এই পঙ্কিল পৃথিবী থেকে তুলে নিয়ে বিনা হিসেবে জান্নাত দিচ্ছেন। ক্ষণিকের কষ্টের বিনিময়ে সে পাচ্ছে অনন্ত সুখ।</p>
+                <p>আর তার এই কষ্টটা মূলত তার বাবা-মা এবং সমাজের জন্য পরীক্ষা—তারা আল্লাহর সিদ্ধান্তে ধৈর্য ধরে কিনা এবং তারা অসহায়দের পাশে দাঁড়ায় কিনা। আল্লাহর বিচারে ভিক্টিম সবসময়ই বিজয়ী, আর জালিম বা দায়িত্বহীনরাই লুজার।"</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div style="font-weight: bold; color: var(--bg-dark); font-size: 1.1em;">ইহতিশামুল হক নাঈম</div>
+            <div>AI Engineer & Islamic Scholar</div>
+            <div class="social-links" style="margin-top: 10px;">
+                <a href="https://www.facebook.com/naeemazhar2" target="_blank">Facebook</a> • 
+                <a href="https://www.youtube.com/@IHTISHAMUL" target="_blank">YouTube</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
